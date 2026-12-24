@@ -3,9 +3,10 @@ import requests
 url = "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD,EUR,CNY"
 reply = requests.get(url, timeout=10)
 print(reply.status_code)
-print(reply.json())
+
 
 data = reply.json()
+print(data)
 
 usd = data["rates"]["USD"]
 print(usd)
