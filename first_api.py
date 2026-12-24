@@ -6,7 +6,6 @@ print(reply.status_code)
 print(reply.json())
 
 data = reply.json()
-print(data)
 
 usd = data["rates"]["USD"]
 print(usd)
